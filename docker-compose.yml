@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  music-lyrics-api:
+    build: .
+    container_name: music-lyrics-api
+    ports:
+      - "8000:8000"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8000
+      - DEBUG=false
+      - LOG_LEVEL=INFO
+      - REDIS_URL=redis://redis:6379/0
+    volumes:
+      - ./logs:/app/logs
+    depends_on:
+      - redis
+    restart: unless-stopped
+    networks:
+      - music-lyrics-network
+
+  redis:
+    image: redis:7-alpine
+    container_name: music-lyrics-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+    networks:
+      - music-lyrics-network
+    command: redis-server --appendonly yes
+
+volumes:
+  redis_data:
+
+networks:
+  music-lyrics-network:
+    driver: bridge

@@ -1,0 +1,1372 @@
+2025-10-20 10:52:54 | INFO     | main:lifespan:54 - 🚀 Music Lyrics API 启动中...
+2025-10-20 10:52:54 | INFO     | main:lifespan:55 - 📝 日志级别: INFO
+2025-10-20 10:52:54 | INFO     | main:lifespan:56 - 🌐 服务地址: http://0.0.0.0:8000
+2025-10-20 10:52:54 | INFO     | main:lifespan:57 - 📚 API文档: http://0.0.0.0:8000/docs
+2025-10-20 10:53:05 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/docs?ide_webview_request_time=1760928783448
+2025-10-20 10:53:05 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/docs?ide_webview_request_time=1760928783448 - 200 - 0.003s
+2025-10-20 10:53:07 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/openapi.json
+2025-10-20 10:53:07 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/openapi.json - 200 - 0.064s
+2025-10-20 10:53:07 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/@vite/client
+2025-10-20 10:53:07 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/@vite/client - 404 - 0.002s
+2025-10-20 10:53:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/
+2025-10-20 10:53:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/ - 200 - 0.003s
+2025-10-20 10:53:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/favicon.ico
+2025-10-20 10:53:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/favicon.ico - 404 - 0.002s
+2025-10-20 10:54:10 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/docs
+2025-10-20 10:54:10 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/docs - 200 - 0.002s
+2025-10-20 10:54:12 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/openapi.json
+2025-10-20 10:54:12 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/openapi.json - 200 - 0.003s
+2025-10-20 10:54:52 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 10:54:53 | WARNING  | services.base:_make_request:76 - Failed to parse JSON response from https://music.163.com/weapi/search/get
+2025-10-20 10:54:53 | WARNING  | services.netease:search_songs:65 - Netease search failed: {'text': ''}
+2025-10-20 10:54:53 | ERROR    | api.routes:search_songs:118 - Search error: SearchResponse.__init__() got an unexpected keyword argument 'code'
+2025-10-20 10:54:53 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 500 - 搜索失败: SearchResponse.__init__() got an unexpected keyword argument 'code'
+2025-10-20 10:54:53 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 500 - 0.371s
+2025-10-20 10:57:24 | INFO     | main:lifespan:62 - 👋 Music Lyrics API 已关闭
+2025-10-20 10:57:30 | INFO     | main:lifespan:54 - 🚀 Music Lyrics API 启动中...
+2025-10-20 10:57:30 | INFO     | main:lifespan:55 - 📝 日志级别: INFO
+2025-10-20 10:57:30 | INFO     | main:lifespan:56 - 🌐 服务地址: http://0.0.0.0:8000
+2025-10-20 10:57:30 | INFO     | main:lifespan:57 - 📚 API文档: http://0.0.0.0:8000/docs
+2025-10-20 10:57:37 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 10:57:38 | WARNING  | services.base:_make_request:76 - Failed to parse JSON response from https://music.163.com/weapi/search/get
+2025-10-20 10:57:38 | WARNING  | services.netease:search_songs:65 - Netease search failed: {'text': ''}
+2025-10-20 10:57:38 | ERROR    | api.routes:search_songs:118 - Search error: SearchResponse.__init__() got an unexpected keyword argument 'code'
+2025-10-20 10:57:38 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 500 - 搜索失败: SearchResponse.__init__() got an unexpected keyword argument 'code'
+2025-10-20 10:57:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 500 - 0.337s
+2025-10-20 10:58:12 | INFO     | main:lifespan:62 - 👋 Music Lyrics API 已关闭
+2025-10-20 10:58:17 | INFO     | main:lifespan:54 - 🚀 Music Lyrics API 启动中...
+2025-10-20 10:58:17 | INFO     | main:lifespan:55 - 📝 日志级别: INFO
+2025-10-20 10:58:17 | INFO     | main:lifespan:56 - 🌐 服务地址: http://0.0.0.0:8000
+2025-10-20 10:58:17 | INFO     | main:lifespan:57 - 📚 API文档: http://0.0.0.0:8000/docs
+2025-10-20 10:58:18 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 10:58:18 | WARNING  | services.base:_make_request:76 - Failed to parse JSON response from https://music.163.com/weapi/search/get
+2025-10-20 10:58:18 | WARNING  | services.netease:search_songs:66 - Netease search failed: {'text': ''}
+2025-10-20 10:58:18 | ERROR    | api.routes:search_songs:117 - Search error: SearchResponse.__init__() got an unexpected keyword argument 'code'
+2025-10-20 10:58:18 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 500 - 搜索失败: SearchResponse.__init__() got an unexpected keyword argument 'code'
+2025-10-20 10:58:18 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 500 - 0.333s
+2025-10-20 11:01:24 | INFO     | main:lifespan:62 - 👋 Music Lyrics API 已关闭
+2025-10-20 11:01:29 | INFO     | main:lifespan:54 - 🚀 Music Lyrics API 启动中...
+2025-10-20 11:01:29 | INFO     | main:lifespan:55 - 📝 日志级别: INFO
+2025-10-20 11:01:29 | INFO     | main:lifespan:56 - 🌐 服务地址: http://0.0.0.0:8000
+2025-10-20 11:01:29 | INFO     | main:lifespan:57 - 📚 API文档: http://0.0.0.0:8000/docs
+2025-10-20 11:01:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 11:01:33 | WARNING  | services.base:_make_request:76 - Failed to parse JSON response from https://music.163.com/weapi/search/get
+2025-10-20 11:01:33 | WARNING  | services.netease:search_songs:66 - Netease search failed: {'text': ''}
+2025-10-20 11:01:33 | ERROR    | api.routes:search_songs:117 - Search error: SearchResponse.__init__() got an unexpected keyword argument 'code'
+2025-10-20 11:01:33 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 500 - 搜索失败: SearchResponse.__init__() got an unexpected keyword argument 'code'
+2025-10-20 11:01:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 500 - 0.392s
+2025-10-20 11:02:26 | INFO     | main:lifespan:62 - 👋 Music Lyrics API 已关闭
+2025-10-20 11:02:31 | INFO     | main:lifespan:54 - 🚀 Music Lyrics API 启动中...
+2025-10-20 11:02:31 | INFO     | main:lifespan:55 - 📝 日志级别: INFO
+2025-10-20 11:02:31 | INFO     | main:lifespan:56 - 🌐 服务地址: http://0.0.0.0:8000
+2025-10-20 11:02:31 | INFO     | main:lifespan:57 - 📚 API文档: http://0.0.0.0:8000/docs
+2025-10-20 11:02:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 11:02:34 | WARNING  | services.base:_make_request:76 - Failed to parse JSON response from https://music.163.com/weapi/search/get
+2025-10-20 11:02:34 | WARNING  | services.netease:search_songs:66 - Netease search failed: {'text': ''}
+2025-10-20 11:02:34 | ERROR    | api.routes:search_songs:117 - Search error: SearchResponse.__init__() got an unexpected keyword argument 'code'
+2025-10-20 11:02:34 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 500 - 搜索失败: SearchResponse.__init__() got an unexpected keyword argument 'code'
+2025-10-20 11:02:34 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 500 - 0.407s
+2025-10-20 11:10:43 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 11:10:43 | ERROR    | main:general_exception_handler:131 - 💥 服务器错误: BaseResponse.__init__() got an unexpected keyword argument 'timestamp'
+2025-10-20 11:11:09 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/listSong?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=1
+2025-10-20 11:11:09 | ERROR    | services.base:_make_request:95 - Request failed for https://u.y.qq.com/cgi-bin/musicu.fcg: 
+2025-10-20 11:11:15 | ERROR    | services.base:_make_request:95 - Request failed for https://u.y.qq.com/cgi-bin/musicu.fcg: 
+2025-10-20 11:11:22 | ERROR    | services.base:_make_request:95 - Request failed for https://u.y.qq.com/cgi-bin/musicu.fcg: 
+2025-10-20 11:11:30 | ERROR    | services.base:_make_request:95 - Request failed for https://u.y.qq.com/cgi-bin/musicu.fcg: 
+2025-10-20 11:11:30 | ERROR    | services.qq_music:search_songs:102 - QQ Music search error: 
+2025-10-20 11:11:30 | ERROR    | api.routes:search_songs:117 - Search error: SearchResponse.__init__() got an unexpected keyword argument 'code'
+2025-10-20 11:11:30 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 500 - 搜索失败: SearchResponse.__init__() got an unexpected keyword argument 'code'
+2025-10-20 11:11:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/listSong?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=1 - 500 - 21.408s
+2025-10-20 11:11:30 | INFO     | main:lifespan:62 - 👋 Music Lyrics API 已关闭
+2025-10-20 11:11:36 | INFO     | main:lifespan:54 - 🚀 Music Lyrics API 启动中...
+2025-10-20 11:11:36 | INFO     | main:lifespan:55 - 📝 日志级别: INFO
+2025-10-20 11:11:36 | INFO     | main:lifespan:56 - 🌐 服务地址: http://0.0.0.0:8000
+2025-10-20 11:11:36 | INFO     | main:lifespan:57 - 📚 API文档: http://0.0.0.0:8000/docs
+2025-10-20 11:11:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/listSong?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0
+2025-10-20 11:11:40 | WARNING  | services.base:_make_request:76 - Failed to parse JSON response from https://music.163.com/weapi/search/get
+2025-10-20 11:11:40 | WARNING  | services.netease:search_songs:66 - Netease search failed: {'text': ''}
+2025-10-20 11:11:40 | ERROR    | api.routes:search_songs:117 - Search error: SearchResponse.__init__() got an unexpected keyword argument 'code'
+2025-10-20 11:11:40 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 500 - 搜索失败: SearchResponse.__init__() got an unexpected keyword argument 'code'
+2025-10-20 11:11:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/listSong?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0 - 500 - 0.365s
+2025-10-20 11:11:48 | INFO     | main:lifespan:62 - 👋 Music Lyrics API 已关闭
+2025-10-20 14:38:28 | INFO     | main:lifespan:54 - 🚀 Music Lyrics API 启动中...
+2025-10-20 14:38:28 | INFO     | main:lifespan:55 - 📝 日志级别: INFO
+2025-10-20 14:38:28 | INFO     | main:lifespan:56 - 🌐 服务地址: http://0.0.0.0:8000
+2025-10-20 14:38:28 | INFO     | main:lifespan:57 - 📚 API文档: http://0.0.0.0:8000/docs
+2025-10-20 14:38:36 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/docs
+2025-10-20 14:38:36 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/docs - 200 - 0.003s
+2025-10-20 14:38:36 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/openapi.json
+2025-10-20 14:38:36 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/openapi.json - 200 - 0.047s
+2025-10-20 14:38:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 14:38:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 14:39:03 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/listSong?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=1
+2025-10-20 14:39:03 | WARNING  | services.qq_music:search_songs:46 - QQ Music API is temporarily disabled due to access restrictions
+2025-10-20 14:39:03 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/listSong?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=1 - 200 - 0.007s
+2025-10-20 14:39:09 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/listSong?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0
+2025-10-20 14:39:09 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/listSong?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0 - 200 - 0.581s
+2025-10-20 14:39:36 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 14:39:37 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.527s
+2025-10-20 15:17:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/docs
+2025-10-20 15:17:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/docs - 200 - 0.002s
+2025-10-20 15:17:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/openapi.json
+2025-10-20 15:17:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/openapi.json - 200 - 0.003s
+2025-10-20 15:17:50 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/docs
+2025-10-20 15:17:50 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/docs - 200 - 0.002s
+2025-10-20 15:17:50 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/openapi.json
+2025-10-20 15:17:50 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/openapi.json - 200 - 0.003s
+2025-10-20 15:19:25 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/.well-known/appspecific/com.chrome.devtools.json
+2025-10-20 15:19:25 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/.well-known/appspecific/com.chrome.devtools.json - 404 - 0.002s
+2025-10-20 15:19:26 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/docs
+2025-10-20 15:19:26 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/docs - 200 - 0.002s
+2025-10-20 15:19:26 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/.well-known/appspecific/com.chrome.devtools.json
+2025-10-20 15:19:26 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/.well-known/appspecific/com.chrome.devtools.json - 404 - 0.003s
+2025-10-20 15:19:27 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/openapi.json
+2025-10-20 15:19:27 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/openapi.json - 200 - 0.003s
+2025-10-20 15:19:41 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/openapi.json
+2025-10-20 15:19:41 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/openapi.json - 200 - 0.003s
+2025-10-20 15:35:50 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 15:35:50 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 15:35:50 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 15:35:50 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.004s
+2025-10-20 15:35:50 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:35:50 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 15:35:50 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:35:50 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 15:35:56 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 15:35:56 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 15:35:56 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 15:35:56 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.002s
+2025-10-20 15:35:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:35:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 15:35:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:35:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 15:36:12 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:36:12 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:36:12 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:36:12 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 15:36:12 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:36:12 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:36:12 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:36:12 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 15:36:27 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:36:27 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:36:27 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:36:27 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 15:36:27 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:36:27 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:36:27 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 15:36:27 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 15:36:27 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:36:27 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:36:27 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 15:36:27 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 15:36:28 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:36:28 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:36:28 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 15:36:28 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 15:36:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:36:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:36:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:36:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 15:36:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:36:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:36:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:36:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 15:36:55 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:36:55 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:36:55 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 15:36:55 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 15:36:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:36:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:36:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 15:36:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 15:36:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:36:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:36:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:36:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 15:36:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:36:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:36:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 15:36:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 15:37:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:37:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:37:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:37:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 15:37:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:37:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:37:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:37:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.002s
+2025-10-20 15:37:05 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:37:05 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:37:07 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:37:07 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:37:07 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 15:37:07 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.007s
+2025-10-20 15:37:07 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:37:07 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:37:07 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:37:07 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:37:07 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 15:37:07 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.007s
+2025-10-20 15:37:25 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:37:25 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.004s
+2025-10-20 15:37:25 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:37:25 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.007s
+2025-10-20 15:37:25 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:37:25 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:37:25 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:37:25 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 15:37:25 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:37:25 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:37:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:37:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:37:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 15:37:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 15:37:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:37:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 15:37:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:37:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.002s
+2025-10-20 15:37:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:37:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 15:37:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:37:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:37:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 15:37:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 15:39:11 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 15:39:11 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.002s
+2025-10-20 15:39:11 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 15:39:12 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.392s
+2025-10-20 15:39:14 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true
+2025-10-20 15:39:14 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true - 200 - 0.002s
+2025-10-20 15:39:14 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true
+2025-10-20 15:39:14 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:39:20 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:39:27 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:39:35 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:39:35 | ERROR    | services.qq_music:get_song_info:146 - Failed to get QQ Music song info: 
+2025-10-20 15:39:35 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 404 - 歌曲未找到或无法获取歌词
+2025-10-20 15:39:35 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true - 404 - 21.142s
+2025-10-20 15:39:35 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true
+2025-10-20 15:39:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:39:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:39:40 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:39:46 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:39:53 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:40:01 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:40:01 | ERROR    | services.qq_music:get_song_info:146 - Failed to get QQ Music song info: 
+2025-10-20 15:40:01 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 404 - 歌曲未找到或无法获取歌词
+2025-10-20 15:40:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true - 404 - 26.098s
+2025-10-20 15:40:22 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true
+2025-10-20 15:40:27 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:40:33 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:40:40 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:40:48 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:40:48 | ERROR    | services.qq_music:get_song_info:146 - Failed to get QQ Music song info: 
+2025-10-20 15:40:48 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 404 - 歌曲未找到或无法获取歌词
+2025-10-20 15:40:48 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true - 404 - 26.103s
+2025-10-20 15:44:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:44:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:44:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 15:44:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 15:44:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:44:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:44:54 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:44:54 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:44:54 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 15:44:54 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 15:44:54 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:44:54 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:45:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:45:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 15:45:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:45:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:46:52 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 15:46:52 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 15:46:52 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:46:52 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:56:04 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 15:56:04 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 200 - 0.002s
+2025-10-20 15:56:04 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 15:56:05 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 200 - 0.410s
+2025-10-20 15:56:07 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true
+2025-10-20 15:56:07 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true - 200 - 0.002s
+2025-10-20 15:56:07 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true
+2025-10-20 15:56:07 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:56:13 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:56:20 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:56:28 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 15:56:28 | ERROR    | services.qq_music:get_song_info:146 - Failed to get QQ Music song info: 
+2025-10-20 15:56:28 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 404 - 歌曲未找到或无法获取歌词
+2025-10-20 15:56:28 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true - 404 - 21.141s
+2025-10-20 15:58:23 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 15:58:23 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 15:58:23 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 15:58:23 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.002s
+2025-10-20 15:58:23 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:58:23 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:58:23 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 15:58:23 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 15:58:31 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:58:31 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 15:58:31 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 15:58:31 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 15:58:31 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 15:58:31 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 15:58:41 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 15:58:41 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.002s
+2025-10-20 15:58:41 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 15:58:41 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.376s
+2025-10-20 15:58:42 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 15:58:42 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.002s
+2025-10-20 15:58:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 15:58:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.512s
+2025-10-20 15:59:26 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 15:59:27 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 200 - 0.463s
+2025-10-20 15:59:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/getLyric?id=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0
+2025-10-20 15:59:42 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 400 - format参数必须是1(LRC)、2(SRT)或3(TXT)
+2025-10-20 15:59:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/getLyric?id=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0 - 400 - 0.004s
+2025-10-20 16:00:00 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&format=1&include_translation=true
+2025-10-20 16:00:00 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 400 - 无效的歌曲ID格式
+2025-10-20 16:00:00 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&format=1&include_translation=true - 400 - 0.005s
+2025-10-20 16:00:23 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:00:24 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.237s
+2025-10-20 16:01:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:01:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:01:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 16:01:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.007s
+2025-10-20 16:01:53 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:01:53 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:03:05 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:03:05 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 16:03:05 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:03:05 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:03:05 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:03:05 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:03:09 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=1&limit=10&offset=0
+2025-10-20 16:03:09 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=1&limit=10&offset=0 - 200 - 0.002s
+2025-10-20 16:03:09 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=1&limit=10&offset=0
+2025-10-20 16:03:09 | WARNING  | services.qq_music:search_songs:46 - QQ Music API is temporarily disabled due to access restrictions
+2025-10-20 16:03:09 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=1&limit=10&offset=0 - 200 - 0.005s
+2025-10-20 16:03:11 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:03:11 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.382s
+2025-10-20 16:03:12 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:03:13 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.549s
+2025-10-20 16:04:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:04:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:04:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:04:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:05:05 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E7%A8%BB%E9%A6%99&source=1&limit=20&offset=0
+2025-10-20 16:05:05 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E7%A8%BB%E9%A6%99&source=1&limit=20&offset=0 - 200 - 0.002s
+2025-10-20 16:05:05 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E7%A8%BB%E9%A6%99&source=1&limit=20&offset=0
+2025-10-20 16:05:05 | WARNING  | services.qq_music:search_songs:46 - QQ Music API is temporarily disabled due to access restrictions
+2025-10-20 16:05:05 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E7%A8%BB%E9%A6%99&source=1&limit=20&offset=0 - 200 - 0.005s
+2025-10-20 16:05:19 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=1&limit=20&offset=0
+2025-10-20 16:05:19 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=1&limit=20&offset=0 - 200 - 0.002s
+2025-10-20 16:05:19 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=1&limit=20&offset=0
+2025-10-20 16:05:19 | WARNING  | services.qq_music:search_songs:46 - QQ Music API is temporarily disabled due to access restrictions
+2025-10-20 16:05:19 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=1&limit=20&offset=0 - 200 - 0.005s
+2025-10-20 16:05:33 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E4%B8%83%E9%87%8C%E9%A6%99&source=1&limit=20&offset=0
+2025-10-20 16:05:33 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E4%B8%83%E9%87%8C%E9%A6%99&source=1&limit=20&offset=0 - 200 - 0.002s
+2025-10-20 16:05:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:05:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E4%B8%83%E9%87%8C%E9%A6%99&source=1&limit=20&offset=0
+2025-10-20 16:05:33 | WARNING  | services.qq_music:search_songs:46 - QQ Music API is temporarily disabled due to access restrictions
+2025-10-20 16:05:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.009s
+2025-10-20 16:05:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E4%B8%83%E9%87%8C%E9%A6%99&source=1&limit=20&offset=0 - 200 - 0.008s
+2025-10-20 16:07:36 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:07:36 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.390s
+2025-10-20 16:07:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:07:39 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.550s
+2025-10-20 16:07:50 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:07:50 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:07:50 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:07:50 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:07:50 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:07:50 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.008s
+2025-10-20 16:07:54 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:07:54 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.130s
+2025-10-20 16:07:55 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:07:55 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.241s
+2025-10-20 16:08:28 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 16:08:28 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:08:28 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:08:28 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:08:28 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 16:08:28 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:08:28 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 16:08:28 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.002s
+2025-10-20 16:08:28 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:08:28 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:08:28 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:08:28 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:08:32 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:08:32 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:08:32 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:08:32 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:08:32 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:08:32 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:08:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:08:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:08:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 16:08:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 16:08:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:08:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:09:16 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:09:16 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:09:16 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:09:16 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:09:53 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:09:53 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:09:53 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:09:53 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:10:02 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=2&include_translation=true
+2025-10-20 16:10:03 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=2&include_translation=true - 200 - 0.556s
+2025-10-20 16:10:08 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:10:08 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:10:10 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=3&include_translation=true
+2025-10-20 16:10:10 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=3&include_translation=true - 200 - 0.236s
+2025-10-20 16:11:29 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:11:29 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.002s
+2025-10-20 16:11:29 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:11:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.471s
+2025-10-20 16:11:30 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:11:30 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.002s
+2025-10-20 16:11:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:11:31 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.239s
+2025-10-20 16:12:07 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:12:07 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:12:07 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:12:07 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:12:07 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:12:07 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:12:08 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:12:08 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:12:08 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:12:08 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:12:08 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:12:08 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:12:29 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:12:29 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:12:29 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:12:29 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:12:29 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:12:29 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:12:31 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:12:31 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:12:31 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.012s
+2025-10-20 16:12:31 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 16:12:31 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:12:31 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:12:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:12:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.130s
+2025-10-20 16:12:35 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:12:35 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.544s
+2025-10-20 16:13:36 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:13:36 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:13:36 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 16:13:36 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 16:13:36 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:13:36 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:13:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:13:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.394s
+2025-10-20 16:13:41 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:13:41 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.237s
+2025-10-20 16:14:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:14:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 16:14:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:14:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:14:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:14:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:15:57 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:15:58 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.372s
+2025-10-20 16:15:58 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:15:59 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.527s
+2025-10-20 16:16:29 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:16:29 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:16:29 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 16:16:29 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 16:16:29 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:16:29 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:16:34 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:16:35 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.132s
+2025-10-20 16:16:36 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:16:36 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.245s
+2025-10-20 16:16:44 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:16:44 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:16:44 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:16:44 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:16:44 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:16:44 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:16:46 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:16:46 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.128s
+2025-10-20 16:16:47 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:16:47 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.242s
+2025-10-20 16:17:02 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:17:02 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 16:17:02 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:17:02 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.004s
+2025-10-20 16:17:02 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:17:02 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:18:20 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:18:20 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:18:20 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:18:20 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:18:20 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:18:20 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:18:34 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 16:18:34 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 16:18:34 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 16:18:34 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:18:34 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 16:18:34 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:18:34 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:18:34 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.002s
+2025-10-20 16:18:34 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:18:34 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:18:34 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:18:34 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:18:34 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:18:34 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:18:34 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 16:18:34 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 16:18:35 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:18:35 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:18:37 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:18:37 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.363s
+2025-10-20 16:18:37 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:18:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.547s
+2025-10-20 16:20:22 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:20:22 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:20:22 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:20:22 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:20:37 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:20:37 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:20:37 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 16:20:37 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 16:21:09 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 16:21:09 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 16:21:09 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:21:09 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 16:21:09 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:21:09 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:21:09 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 16:21:09 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:21:41 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:21:41 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:21:41 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:21:41 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:21:46 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 16:21:46 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 200 - 0.002s
+2025-10-20 16:21:46 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 16:21:47 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 200 - 0.426s
+2025-10-20 16:21:47 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:21:47 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.002s
+2025-10-20 16:21:47 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:21:48 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.527s
+2025-10-20 16:24:35 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:24:35 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:25:18 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 16:25:18 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:25:18 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 16:25:18 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 16:25:18 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:25:18 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 16:25:18 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:25:18 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:25:18 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:25:18 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:25:18 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:25:18 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:25:22 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:25:22 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.002s
+2025-10-20 16:25:22 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:25:23 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.382s
+2025-10-20 16:25:24 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:25:24 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.582s
+2025-10-20 16:26:36 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:26:36 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:26:36 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:26:36 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:26:36 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:26:36 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:26:39 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:26:39 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.130s
+2025-10-20 16:26:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:26:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.247s
+2025-10-20 16:26:47 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:26:47 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:26:47 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:26:47 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:26:47 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:26:47 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:26:50 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:26:50 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.127s
+2025-10-20 16:26:51 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:26:51 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.239s
+2025-10-20 16:27:08 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:27:08 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 16:27:08 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:27:08 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:27:08 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:27:08 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:27:59 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:27:59 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:27:59 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:27:59 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:27:59 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:27:59 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:28:04 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:28:04 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.380s
+2025-10-20 16:28:05 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:28:05 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.545s
+2025-10-20 16:28:08 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:28:08 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:28:08 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:28:08 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:28:08 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:28:08 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:28:11 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:28:11 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.129s
+2025-10-20 16:28:12 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:28:12 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.240s
+2025-10-20 16:28:37 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:28:37 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:28:37 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:28:37 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:28:37 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:28:37 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:28:41 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:28:41 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.129s
+2025-10-20 16:28:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:28:43 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.249s
+2025-10-20 16:28:45 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:28:45 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:28:45 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:28:45 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:28:45 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:28:45 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:28:48 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:28:48 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.128s
+2025-10-20 16:28:49 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:28:49 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.241s
+2025-10-20 16:29:24 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:29:24 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:29:24 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:29:24 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:29:24 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:29:24 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:29:27 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:29:27 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.128s
+2025-10-20 16:29:28 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:29:28 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.239s
+2025-10-20 16:29:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:29:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 16:29:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:29:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:29:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:29:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:29:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:29:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:29:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 16:29:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 16:29:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:29:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:29:44 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:29:44 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.126s
+2025-10-20 16:29:44 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:29:45 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.235s
+2025-10-20 16:30:21 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:30:21 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:30:21 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:30:21 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 16:30:21 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:30:21 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:30:23 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:30:24 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.395s
+2025-10-20 16:30:25 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:30:25 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.553s
+2025-10-20 16:41:33 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 16:41:33 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:41:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:41:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 16:41:33 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 16:41:33 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 16:41:33 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:41:33 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.004s
+2025-10-20 16:41:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:41:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:41:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:41:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:41:43 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:41:43 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:41:43 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:41:43 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 16:41:43 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:41:43 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:42:14 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:42:14 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:42:14 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:42:14 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:42:14 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:42:14 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:42:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:42:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:42:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.012s
+2025-10-20 16:42:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 16:42:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:42:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:43:46 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:43:46 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:43:46 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:43:46 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:43:46 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:43:46 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:44:02 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:44:02 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:44:02 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:44:02 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:44:02 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:44:02 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:45:34 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:45:34 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:45:34 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:45:34 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:47:17 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:47:17 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:47:17 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:47:17 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:47:18 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:47:18 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:47:18 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 16:47:18 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 16:47:46 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:47:46 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 16:47:46 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:47:46 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.004s
+2025-10-20 16:47:46 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:47:46 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:47:46 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.007s
+2025-10-20 16:47:46 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 16:48:09 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:48:09 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:48:09 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 16:48:09 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.007s
+2025-10-20 16:48:31 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:48:31 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 16:48:31 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:48:31 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.004s
+2025-10-20 16:48:45 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:48:45 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:48:45 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:48:45 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:49:24 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 16:49:24 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:49:24 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 16:49:24 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 16:49:24 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:49:24 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.004s
+2025-10-20 16:49:24 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:49:24 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:49:24 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:49:24 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:49:24 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:49:24 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:49:57 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 16:49:57 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 200 - 0.002s
+2025-10-20 16:49:57 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 16:49:57 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 200 - 0.423s
+2025-10-20 16:52:15 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 16:52:15 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.002s
+2025-10-20 16:52:15 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:52:15 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:52:15 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 16:52:15 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:52:15 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:52:15 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:52:43 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:52:43 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:52:43 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.007s
+2025-10-20 16:52:43 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 16:53:22 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:53:22 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:53:22 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:53:22 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:53:22 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:53:22 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:53:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:53:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:53:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:53:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:53:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:53:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:53:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:53:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:53:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 16:53:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 16:53:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:53:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:54:02 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:54:02 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:54:02 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:54:02 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:54:02 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:54:02 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:54:13 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:54:13 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:54:13 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.028s
+2025-10-20 16:54:13 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.029s
+2025-10-20 16:54:13 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:54:13 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:54:43 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:54:43 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:54:43 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:54:43 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:54:43 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:54:43 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.002s
+2025-10-20 16:54:54 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:54:54 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:54:54 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:54:54 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:54:54 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:54:54 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.002s
+2025-10-20 16:55:00 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:55:00 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:55:00 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:55:00 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:55:00 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:55:00 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:55:13 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:55:13 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:55:13 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:55:13 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:55:13 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:55:13 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:55:23 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:55:23 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:55:23 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:55:23 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:55:23 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:55:23 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:55:35 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:55:35 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:55:35 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:55:35 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:55:35 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:55:35 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:56:03 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:56:03 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:56:03 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:56:03 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:56:03 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:56:03 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:56:04 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:56:04 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:56:04 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:56:04 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:56:04 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:56:04 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:56:12 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 16:56:12 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 16:56:12 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 16:56:12 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:56:12 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:56:12 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.007s
+2025-10-20 16:56:12 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:56:12 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:56:12 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:56:12 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:56:12 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.007s
+2025-10-20 16:56:12 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 16:56:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:56:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:56:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 16:56:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 16:56:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:56:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:56:48 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:56:48 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:56:48 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:56:48 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:56:48 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:56:48 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:56:57 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:56:57 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 16:56:57 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 16:56:57 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 16:56:57 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 16:56:57 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 16:57:08 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:57:08 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.002s
+2025-10-20 16:57:08 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0
+2025-10-20 16:57:09 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=10&offset=0 - 200 - 0.493s
+2025-10-20 16:57:12 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:57:12 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.002s
+2025-10-20 16:57:12 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:57:12 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:57:12 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.002s
+2025-10-20 16:57:13 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.537s
+2025-10-20 16:57:13 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:57:13 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.239s
+2025-10-20 16:57:18 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 16:57:18 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.241s
+2025-10-20 17:01:05 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:01:05 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:01:05 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 17:01:05 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 17:01:18 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:01:18 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:01:18 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 17:01:18 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 17:01:35 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:01:35 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:01:35 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:01:35 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:02:03 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 17:02:03 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:02:03 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 17:02:03 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 17:02:03 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 17:02:03 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.005s
+2025-10-20 17:02:03 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:02:03 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:02:03 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:02:03 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:02:03 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:02:03 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:02:31 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:02:31 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:02:31 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:02:31 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 17:02:41 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 17:02:41 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 200 - 0.002s
+2025-10-20 17:02:41 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 17:02:41 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 200 - 0.415s
+2025-10-20 17:02:48 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=2630394098&source=0&format=1&include_translation=true
+2025-10-20 17:02:48 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=2630394098&source=0&format=1&include_translation=true
+2025-10-20 17:02:48 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=2630394098&source=0&format=1&include_translation=true - 200 - 0.004s
+2025-10-20 17:02:48 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=2630394098&source=0&format=1&include_translation=true - 200 - 0.004s
+2025-10-20 17:02:48 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=2630394098&source=0&format=1&include_translation=true
+2025-10-20 17:02:48 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=2630394098&source=0&format=1&include_translation=true - 200 - 0.532s
+2025-10-20 17:02:49 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=2630394098&source=0&format=1&include_translation=true
+2025-10-20 17:02:49 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=2630394098&source=0&format=1&include_translation=true - 200 - 0.237s
+2025-10-20 17:02:52 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=1476792533&source=0&format=1&include_translation=true
+2025-10-20 17:02:52 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=1476792533&source=0&format=1&include_translation=true
+2025-10-20 17:02:52 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=1476792533&source=0&format=1&include_translation=true - 200 - 0.004s
+2025-10-20 17:02:52 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=1476792533&source=0&format=1&include_translation=true - 200 - 0.004s
+2025-10-20 17:02:52 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=1476792533&source=0&format=1&include_translation=true
+2025-10-20 17:02:53 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=1476792533&source=0&format=1&include_translation=true - 200 - 0.553s
+2025-10-20 17:02:53 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=1476792533&source=0&format=1&include_translation=true
+2025-10-20 17:02:53 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=1476792533&source=0&format=1&include_translation=true - 200 - 0.240s
+2025-10-20 17:02:56 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=445124298&source=0&format=1&include_translation=true
+2025-10-20 17:02:56 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=445124298&source=0&format=1&include_translation=true
+2025-10-20 17:02:56 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=445124298&source=0&format=1&include_translation=true - 200 - 0.005s
+2025-10-20 17:02:56 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=445124298&source=0&format=1&include_translation=true - 200 - 0.004s
+2025-10-20 17:02:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=445124298&source=0&format=1&include_translation=true
+2025-10-20 17:02:57 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=445124298&source=0&format=1&include_translation=true - 200 - 0.530s
+2025-10-20 17:02:57 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=445124298&source=0&format=1&include_translation=true
+2025-10-20 17:02:57 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=445124298&source=0&format=1&include_translation=true - 200 - 0.249s
+2025-10-20 17:03:09 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:03:09 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:03:09 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:03:09 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:03:14 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 17:03:14 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 17:03:14 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.011s
+2025-10-20 17:03:14 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.011s
+2025-10-20 17:03:14 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:03:14 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:03:14 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 17:03:14 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 17:03:18 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 17:03:18 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.544s
+2025-10-20 17:03:45 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E6%88%91%E6%AC%B2%E6%88%90%E4%BB%99&source=1&limit=20&offset=0
+2025-10-20 17:03:45 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E6%88%91%E6%AC%B2%E6%88%90%E4%BB%99&source=1&limit=20&offset=0 - 200 - 0.002s
+2025-10-20 17:03:45 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E6%88%91%E6%AC%B2%E6%88%90%E4%BB%99&source=1&limit=20&offset=0
+2025-10-20 17:03:45 | WARNING  | services.qq_music:search_songs:46 - QQ Music API is temporarily disabled due to access restrictions
+2025-10-20 17:03:45 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E6%88%91%E6%AC%B2%E6%88%90%E4%BB%99&source=1&limit=20&offset=0 - 200 - 0.005s
+2025-10-20 17:03:47 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E6%88%91%E6%AC%B2%E6%88%90%E4%BB%99&source=0&limit=20&offset=0
+2025-10-20 17:03:47 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E6%88%91%E6%AC%B2%E6%88%90%E4%BB%99&source=0&limit=20&offset=0 - 200 - 0.002s
+2025-10-20 17:03:47 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E6%88%91%E6%AC%B2%E6%88%90%E4%BB%99&source=0&limit=20&offset=0
+2025-10-20 17:03:47 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E6%88%91%E6%AC%B2%E6%88%90%E4%BB%99&source=0&limit=20&offset=0 - 200 - 0.462s
+2025-10-20 17:03:53 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=145982&source=0&format=1&include_translation=true
+2025-10-20 17:03:53 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=145982&source=0&format=1&include_translation=true - 200 - 0.003s
+2025-10-20 17:03:53 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=145982&source=0&format=1&include_translation=true
+2025-10-20 17:03:53 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=145982&source=0&format=1&include_translation=true - 200 - 0.002s
+2025-10-20 17:03:53 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=145982&source=0&format=1&include_translation=true
+2025-10-20 17:03:54 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=145982&source=0&format=1&include_translation=true - 200 - 0.529s
+2025-10-20 17:03:54 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=145982&source=0&format=1&include_translation=true
+2025-10-20 17:03:54 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=145982&source=0&format=1&include_translation=true - 200 - 0.241s
+2025-10-20 17:03:59 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=145982&source=0&format=1&include_translation=true
+2025-10-20 17:03:59 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=145982&source=0&format=1&include_translation=true - 200 - 0.244s
+2025-10-20 17:06:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:06:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:06:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:06:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.007s
+2025-10-20 17:06:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:06:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:06:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 17:06:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.007s
+2025-10-20 17:07:14 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:07:14 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:07:14 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:07:14 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:07:14 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:07:14 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:07:14 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 17:07:14 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:07:14 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:07:14 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:07:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:07:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:07:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:07:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.007s
+2025-10-20 17:07:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:07:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 17:07:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:07:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:07:30 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:07:30 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:08:54 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:08:54 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:08:54 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 17:08:54 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 17:08:54 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:08:54 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:08:54 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 17:08:54 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 17:09:11 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:09:11 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:09:11 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 17:09:11 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 17:09:11 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:09:11 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:09:11 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:09:11 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:09:11 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.010s
+2025-10-20 17:09:11 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.011s
+2025-10-20 17:09:19 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:09:19 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:09:19 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 17:09:19 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:09:19 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:09:19 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:09:19 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:09:19 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:09:19 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 17:09:19 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 17:10:02 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:10:02 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:10:03 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 17:10:03 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:10:03 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:10:03 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:11:00 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:11:00 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:11:00 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:11:00 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 17:11:01 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 17:11:01 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 17:11:01 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.004s
+2025-10-20 17:11:01 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 17:11:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:11:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:11:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.008s
+2025-10-20 17:11:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:11:07 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 17:11:08 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 200 - 0.455s
+2025-10-20 17:11:09 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 17:11:09 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.002s
+2025-10-20 17:11:09 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 17:11:10 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.541s
+2025-10-20 17:14:27 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:14:27 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:14:27 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:14:27 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:14:38 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 17:14:38 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 17:14:38 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 17:14:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:14:38 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.008s
+2025-10-20 17:14:38 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.009s
+2025-10-20 17:14:38 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.009s
+2025-10-20 17:14:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.010s
+2025-10-20 17:14:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:14:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:14:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:14:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:14:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:14:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:14:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:14:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:14:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:14:38 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:14:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 17:14:38 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 17:15:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:15:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:15:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:15:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:15:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:15:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 17:15:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:15:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:15:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 17:15:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:15:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:15:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:15:01 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:15:01 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:15:13 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:15:13 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:15:13 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:15:13 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:15:13 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:15:13 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:20:21 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:20:21 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:20:21 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:20:21 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:20:21 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.010s
+2025-10-20 17:20:21 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.011s
+2025-10-20 17:20:21 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.011s
+2025-10-20 17:20:21 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.015s
+2025-10-20 17:20:21 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:20:21 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:20:21 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:20:21 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:20:21 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:20:21 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:20:22 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:20:22 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:20:22 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:20:22 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:21:26 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:21:26 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:21:26 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 17:21:26 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:21:26 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:21:26 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:21:56 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 17:21:56 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 17:21:56 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 17:21:56 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 17:21:56 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 17:21:56 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.005s
+2025-10-20 17:21:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:21:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:21:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.006s
+2025-10-20 17:21:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 17:21:56 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:21:56 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:25:59 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:25:59 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:25:59 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 17:25:59 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:26:09 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 17:26:09 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 200 - 0.002s
+2025-10-20 17:26:09 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0
+2025-10-20 17:26:09 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20&offset=0 - 200 - 0.418s
+2025-10-20 17:27:25 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:27:25 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:27:25 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 17:27:25 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:27:26 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:27:26 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:27:26 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:27:26 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:27:26 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:27:26 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:27:26 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:27:26 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:27:33 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 17:27:33 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 17:27:33 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 17:27:33 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 17:27:33 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:27:33 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.007s
+2025-10-20 17:27:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:27:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:27:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:27:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.007s
+2025-10-20 17:27:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:27:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:27:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:27:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:27:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:27:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:27:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:27:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:27:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:27:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:27:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:27:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:27:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:27:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:27:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:27:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:27:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:27:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:27:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:27:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:39:26 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 17:39:26 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 17:39:26 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.004s
+2025-10-20 17:39:26 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 17:39:26 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/api/v1/platforms
+2025-10-20 17:39:26 | INFO     | main:log_requests:93 - 📥 OPTIONS http://localhost:8000/health
+2025-10-20 17:39:26 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 17:39:26 | INFO     | main:log_requests:102 - 📤 OPTIONS http://localhost:8000/health - 200 - 0.005s
+2025-10-20 17:39:26 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:39:26 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:39:26 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:39:26 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:39:26 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.005s
+2025-10-20 17:39:26 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 17:39:26 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:39:26 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:39:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:39:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:39:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.005s
+2025-10-20 17:39:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.006s
+2025-10-20 17:39:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:39:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.002s
+2025-10-20 17:39:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:39:33 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:39:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:39:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-20 17:39:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:39:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:39:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:39:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.004s
+2025-10-20 17:39:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/health
+2025-10-20 17:39:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/health - 200 - 0.003s
+2025-10-20 17:39:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:39:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:39:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-20 17:39:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.002s
+2025-10-20 17:50:05 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20
+2025-10-20 17:50:05 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20 - 200 - 0.438s
+2025-10-20 17:50:40 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20
+2025-10-20 17:50:40 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20 - 200 - 0.161s
+2025-10-20 17:52:42 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20
+2025-10-20 17:52:42 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20 - 200 - 0.445s
+2025-10-20 17:52:43 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true
+2025-10-20 17:52:43 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:52:49 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:52:56 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:53:04 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:53:04 | ERROR    | services.qq_music:get_song_info:146 - Failed to get QQ Music song info: 
+2025-10-20 17:53:04 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 404 - 歌曲未找到或无法获取歌词
+2025-10-20 17:53:04 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true - 404 - 21.138s
+2025-10-20 17:53:49 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20
+2025-10-20 17:53:49 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3&source=0&limit=20 - 200 - 0.161s
+2025-10-20 17:53:50 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true
+2025-10-20 17:53:56 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:54:02 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:54:09 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:54:17 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:54:17 | ERROR    | services.qq_music:get_song_info:146 - Failed to get QQ Music song info: 
+2025-10-20 17:54:17 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 404 - 歌曲未找到或无法获取歌词
+2025-10-20 17:54:17 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true - 404 - 26.100s
+2025-10-20 17:54:17 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true
+2025-10-20 17:54:22 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:54:23 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 17:54:24 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.528s
+2025-10-20 17:54:28 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:54:31 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 17:54:31 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.239s
+2025-10-20 17:54:33 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true
+2025-10-20 17:54:35 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:54:38 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:54:43 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:54:43 | ERROR    | services.qq_music:get_song_info:146 - Failed to get QQ Music song info: 
+2025-10-20 17:54:43 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 404 - 歌曲未找到或无法获取歌词
+2025-10-20 17:54:43 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true - 404 - 26.098s
+2025-10-20 17:54:43 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true
+2025-10-20 17:54:44 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:54:48 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:54:51 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:54:54 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:54:59 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:54:59 | ERROR    | services.qq_music:get_song_info:146 - Failed to get QQ Music song info: 
+2025-10-20 17:54:59 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 404 - 歌曲未找到或无法获取歌词
+2025-10-20 17:54:59 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true - 404 - 26.096s
+2025-10-20 17:55:01 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:55:09 | ERROR    | services.base:_make_request:105 - Request failed for https://c.y.qq.com/soso/fcgi-bin/client_search_cp: 
+2025-10-20 17:55:09 | ERROR    | services.qq_music:get_song_info:146 - Failed to get QQ Music song info: 
+2025-10-20 17:55:09 | WARNING  | main:http_exception_handler:111 - ❌ HTTP异常: 404 - 歌曲未找到或无法获取歌词
+2025-10-20 17:55:09 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=1&format=1&include_translation=true - 404 - 26.098s
+2025-10-20 17:55:18 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 17:55:18 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.242s
+2025-10-20 18:02:05 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 18:02:06 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.618s
+2025-10-20 18:27:39 | INFO     | main:log_requests:93 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-20 18:27:39 | INFO     | main:log_requests:102 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.541s
+2025-10-21 09:00:36 | INFO     | main:lifespan:55 - 🚀 Music Lyrics API 启动中...
+2025-10-21 09:00:36 | INFO     | main:lifespan:56 - 📝 日志级别: INFO
+2025-10-21 09:00:36 | INFO     | main:lifespan:57 - 🌐 服务地址: http://0.0.0.0:8000
+2025-10-21 09:00:36 | INFO     | main:lifespan:58 - 📚 API文档: http://0.0.0.0:8000/docs
+2025-10-21 09:00:47 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/static/index.html?ide_webview_request_time=1761008444949
+2025-10-21 09:00:47 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/static/index.html?ide_webview_request_time=1761008444949 - 200 - 0.043s
+2025-10-21 09:00:47 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/static/css/style.css
+2025-10-21 09:00:47 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/static/css/style.css - 200 - 0.004s
+2025-10-21 09:00:47 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/static/js/app.js
+2025-10-21 09:00:47 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/static/js/app.js - 200 - 0.004s
+2025-10-21 09:00:47 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-21 09:00:47 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-21 09:00:47 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/@vite/client
+2025-10-21 09:00:47 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/@vite/client - 404 - 0.003s
+2025-10-21 09:20:17 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-21 09:20:18 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.596s
+2025-10-21 09:20:33 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20
+2025-10-21 09:20:34 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20 - 200 - 0.459s
+2025-10-21 09:20:36 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true
+2025-10-21 09:20:36 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true - 200 - 0.528s
+2025-10-21 09:21:16 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/static/index.html
+2025-10-21 09:21:16 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/static/index.html - 200 - 0.004s
+2025-10-21 09:21:17 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/static/css/style.css
+2025-10-21 09:21:17 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/static/js/app.js
+2025-10-21 09:21:17 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/static/css/style.css - 200 - 0.008s
+2025-10-21 09:21:17 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/static/js/app.js - 200 - 0.008s
+2025-10-21 09:21:17 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/platforms
+2025-10-21 09:21:17 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/platforms - 200 - 0.003s
+2025-10-21 09:21:17 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/favicon.ico
+2025-10-21 09:21:17 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/favicon.ico - 404 - 0.002s
+2025-10-21 09:21:20 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/.well-known/appspecific/com.chrome.devtools.json
+2025-10-21 09:21:20 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/.well-known/appspecific/com.chrome.devtools.json - 404 - 0.002s
+2025-10-21 09:21:25 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20
+2025-10-21 09:21:25 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20 - 200 - 0.162s
+2025-10-21 09:22:27 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true
+2025-10-21 09:22:28 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true - 200 - 0.257s
+2025-10-21 09:22:44 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true
+2025-10-21 09:22:44 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true - 200 - 0.538s
+2025-10-21 09:27:23 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20
+2025-10-21 09:27:24 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20 - 200 - 0.457s
+2025-10-21 09:27:49 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20
+2025-10-21 09:27:50 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20 - 200 - 0.160s
+2025-10-21 09:34:52 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20
+2025-10-21 09:34:52 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20 - 200 - 0.427s
+2025-10-21 09:35:05 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true
+2025-10-21 09:35:05 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true - 200 - 0.579s
+2025-10-21 09:35:31 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3&source=0&limit=20
+2025-10-21 09:35:31 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%A4%A7%E7%9F%B3&source=0&limit=20 - 200 - 0.433s
+2025-10-21 09:35:49 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-21 09:35:49 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.529s
+2025-10-21 09:51:20 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true
+2025-10-21 09:51:20 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true - 200 - 0.542s
+2025-10-21 09:53:10 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true
+2025-10-21 09:53:11 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true - 200 - 0.258s
+2025-10-21 09:53:19 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true
+2025-10-21 09:53:19 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true - 200 - 0.253s
+2025-10-21 09:53:29 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true
+2025-10-21 09:53:29 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/lyrics?id=5257138&source=0&format=1&include_translation=true - 200 - 0.545s
+2025-10-21 09:55:40 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=1&limit=20
+2025-10-21 09:55:40 | WARNING  | services.qq_music:search_songs:46 - QQ Music API is temporarily disabled due to access restrictions
+2025-10-21 09:55:40 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=1&limit=20 - 200 - 0.006s
+2025-10-21 09:55:42 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20
+2025-10-21 09:55:42 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20 - 200 - 0.434s
+2025-10-21 10:02:50 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20
+2025-10-21 10:02:51 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20 - 200 - 0.438s
+2025-10-21 10:03:15 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20
+2025-10-21 10:03:15 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/search?name=%E5%91%A8%E6%9D%B0%E4%BC%A6&source=0&limit=20 - 200 - 0.161s
+2025-10-21 10:10:07 | INFO     | main:log_requests:94 - 📥 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true
+2025-10-21 10:10:08 | INFO     | main:log_requests:103 - 📤 GET http://localhost:8000/api/v1/lyrics?id=386830&source=0&format=1&include_translation=true - 200 - 0.530s
